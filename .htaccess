@@ -1,0 +1,5 @@
+DirectoryIndex index.php
+Require local
+<FilesMatch "\.(sql|md|txt)$">
+ Require all denied
+</FilesMatch>
